@@ -1,0 +1,77 @@
+/* Motion Background Utilities */
+
+.motion-bg {
+  position: relative;
+  overflow: hidden;
+}
+
+.motion-bg::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    45deg, 
+    var(--motion-color-1, #667eea), 
+    var(--motion-color-2, #764ba2), 
+    var(--motion-color-3, #f093fb), 
+    var(--motion-color-4, #4facfe)
+  );
+  background-size: 400% 400%;
+  animation: motionGradientMove 15s ease infinite;
+  z-index: -10;
+  opacity: var(--motion-opacity, 1);
+}
+
+/* Variant: Diagonal Clip */
+.motion-bg-diagonal::before {
+  clip-path: polygon(0 0, 100% 0, 85% 100%, 0 100%);
+}
+
+/* Variant: Wave Clip */
+.motion-bg-wave::before {
+  clip-path: polygon(0 20%, 100% 0%, 100% 80%, 0% 100%);
+  animation: motionGradientMove 15s ease infinite, waveMove 12s ease-in-out infinite;
+}
+
+/* Variant: Circle */
+.motion-bg-circle::before {
+  clip-path: circle(70% at 50% 50%);
+  animation: motionGradientMove 15s ease infinite, pulseScale 8s ease-in-out infinite;
+}
+
+/* Animations */
+@keyframes motionGradientMove {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+@keyframes waveMove {
+  0% {
+    clip-path: polygon(0 20%, 100% 0%, 100% 80%, 0% 100%);
+  }
+  50% {
+    clip-path: polygon(0 40%, 100% 20%, 100% 60%, 0% 80%);
+  }
+  100% {
+    clip-path: polygon(0 20%, 100% 0%, 100% 80%, 0% 100%);
+  }
+}
+
+@keyframes pulseScale {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+}

@@ -1,0 +1,45 @@
+@import "tailwindcss";
+@import "./motion-utilities.css"; 
+
+/* Global Styles */
+html,
+body {
+  @apply min-h-screen;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  position: relative;
+}
+
+body::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: linear-gradient(45deg, #667eea, #764ba2, #f093fb, #f22641, #4facfe, #00f2fe);
+  background-size: 400% 400%;
+  animation: gradientMove 15s ease infinite;
+  clip-path: polygon(0 0, 100% 0, 100% 73%, 0 85%);
+  z-index: -10;
+}
+
+main {
+  @apply min-h-screen;
+  position: relative;
+  z-index: 10;
+}
+
+/* Moving Gradient Animation */
+@keyframes gradientMove {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
