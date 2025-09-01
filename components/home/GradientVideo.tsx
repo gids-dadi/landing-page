@@ -6,7 +6,7 @@ interface GradientVideoProps {
 
 const GradientVideo = ({ children }: GradientVideoProps) => {
   return (
-    <div className="relative w-full h-[500px] rounded-2xl overflow-hidden">
+    <div className="relative w-full min-h-[600px] p-4 rounded-2xl overflow-hidden">
       {/* Background Video */}
       <video
         src="/gradient.mov"

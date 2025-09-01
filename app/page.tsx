@@ -5,6 +5,8 @@ import GradientVideo from "@/components/home/GradientVideo";
 import HeroSection from "@/components/home/HeroSection";
 import MainText from "@/components/home/MainText";
 import ScreenRecording from "@/components/home/ScreenRecording";
+import SqueLegalPlatform from "@/components/home/SqueLegalPlatform";
+import SqueTabs from "@/components/home/SqueTabs";
 import images from "@/constant/images";
 import Image from "next/image";
 
@@ -59,9 +61,17 @@ export default function Home() {
         <Confidential/>
         <Ask/>
       </div>
-      <div className="">
+      <div className="w-full">
         <ScreenRecording/>
       </div>
+
+      <div className="w-full">
+        <SqueLegalPlatform/>
+      </div>
+
+      <GradientVideo>
+        <SqueTabs/>
+      </GradientVideo>
 
 
 

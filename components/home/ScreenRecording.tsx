@@ -5,7 +5,7 @@ const ScreenRecording = () => {
   return (
     <div className="flex flex-col items-center justify-center bg-gray-50 min-h-screen py-12 px-6">
       {/* Header */}
-      <div className="text-center max-w-4xl mb-12">
+      <div className="text-center max-w-4xl mb-6">
         <h2 className="text-xl md:text-2xl font-semibold text-gray-800 mb-4">
           <span className="text-blue-600">Find Work</span> →{" "}
           <span className="text-blue-600">Approve</span> →{" "}
@@ -20,12 +20,12 @@ const ScreenRecording = () => {
       </div>
 
       {/* Video */}
-      <div className="rounded-2xl overflow-hidden shadow-lg w-full max-w-5xl">
+      <div className="rounded-2xl border-8 border-gray-600 overflow-hidden shadow-lg w-full max-w-5xl">
         <video
           src="/screen-recording.mov"
           controls
           autoPlay
-          loop
+          loop  
           muted
           className="w-full h-auto"
         />
