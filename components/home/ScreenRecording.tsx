@@ -3,7 +3,7 @@ import React from "react";
 
 const ScreenRecording = () => {
   return (
-    <div className="flex flex-col items-center justify-center bg-gray-50 min-h-screen py-12 px-6">
+    <div className="flex flex-col items-center justify-center bg-gray-50  py-12 px-6">
       {/* Header */}
       <div className="text-center max-w-4xl mb-6">
         <h2 className="text-xl md:text-2xl font-semibold text-gray-800 mb-4">

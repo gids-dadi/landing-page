@@ -2,7 +2,17 @@
 @import "tw-animate-css";
 @import "./motion-utilities.css"; 
 
+@theme {
+  /* Fonts */
+  --font-sans: var(--font-poppins-regular), sans-serif; /* Default font */
+  --font-poppins-black: var(--font-poppins-black), sans-serif;
+  --font-poppins-bold: var(--font-poppins-bold), sans-serif;
+  --font-poppins-light: var(--font-poppins-light), sans-serif;
+  --font-poppins-medium: var(--font-poppins-medium), sans-serif;
+  --font-poppins-regular: var(--font-poppins-regular), sans-serif;
+  --font-poppins-semi-bold: var(--font-poppins-semi-bold), sans-serif;
 
+}
 
 /* Global Styles */
 html,

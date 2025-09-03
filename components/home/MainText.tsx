@@ -1,4 +1,4 @@
-import React from 'react'
+import React from "react";
 
 interface MainTextProps {
   text: string;
@@ -6,10 +6,10 @@ interface MainTextProps {
 
 const MainText = ({ text }: MainTextProps) => {
   return (
-    <p className="w-full font-poppins-regular text-lg sm:text-xl">
+    <p className="text-base sm:text-lg text-gray-300 leading-relaxed">
       {text}
     </p>
   );
-}
+};
 
-export default MainText
+export default MainText;
