@@ -18,10 +18,10 @@ const SupportScrollCollections = dynamic(() => import("@/components/home/Support
 
 export default function Home() {
   return (
-    <div className="w-full relative h-full flex flex-col gap-20 px-4 sm:px-6 md:px-12 lg:px-20 bg-gradient-to-b from-black via-gray-900 to-gray-800">
+    <div className="w-full relative h-full flex flex-col gap-20 px-4 sm:px-6 md:px-12 lg:px-20 bg-transparent">
       {/* Hero Section */}
-      <section className="relative w-full text-white pt-20 pb-24">
-        <div className="container max-w-screen-xl mx-auto">
+      <section className="relative w-full text-white pb-24">
+        {/* <div className=" mx-auto"> */}
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
             {/* Left: Hero Text */}
             <motion.div
@@ -59,7 +59,7 @@ export default function Home() {
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent" />
             </motion.div>
-          </div>
+          {/* </div> */}
         </div>
       </section>
 

@@ -2,11 +2,6 @@
 import Image from "next/image";
 import Link from "next/link";
 import React, { useState } from "react";
-import {
-  RiMenuFold3Line,
-  RiCloseLine,
-  RiArrowRightSLine,
-} from "react-icons/ri";
 
 const NavBar = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -68,9 +63,13 @@ const NavBar = () => {
           <div className="sm:hidden">
             <button onClick={toggleMenu} className="p-2">
               {isMenuOpen ? (
-                <RiCloseLine size={24} color="#fff" />
+                <span className="#fff size-4" >
+                  X 
+                </span>
               ) : (
-                <RiMenuFold3Line size={24} color="#fff" />
+                <span className="#fff size-4" >
+                ## 
+                </span>
               )}
             </button>
           </div>
@@ -90,9 +89,9 @@ const NavBar = () => {
               className="object-contain"
               priority
             />
-            <button onClick={toggleMenu} className="p-2">
+            {/* <button onClick={toggleMenu} className="p-2">
               <RiCloseLine size={24} color="#000" />
-            </button>
+            </button> */}
           </div>
 
           {/* Mobile Menu Content */}
@@ -107,7 +106,10 @@ const NavBar = () => {
                     <button className="w-full flex items-center justify-between p-4 text-left text-gray-700 hover:bg-gray-50 transition-colors duration-150">
                       <span className="text-base font-medium">{item.name}</span>
                       {item.hasSubmenu && (
-                        <RiArrowRightSLine size={20} color="#666" />
+                        // <RiArrowRightSLine size={20} color="#666" />
+                        <span className="#666 size-4" >
+                        7
+                        </span>
                       )}
                     </button>
                   </div>

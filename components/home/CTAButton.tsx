@@ -37,7 +37,7 @@ const CTAButtons = ({ primaryLabel, secondaryLabel }: CTAButtonsProps) => {
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.7 }}
     >
-      <button className="px-6 py-3 rounded-xl bg-blue-600 hover:bg-blue-700 transition text-white text-lg font-semibold shadow-lg">
+      <button className="px-6 py-3 rounded-xl bg-blue-600 hover:bg-blue-700 transition text-white text-lg font-semibold shadow-lg whitespace-nowrap">
         {primaryLabel}
       </button>
       <button className="px-6 py-3 rounded-xl border border-gray-400 hover:border-white transition text-lg font-semibold text-white">
