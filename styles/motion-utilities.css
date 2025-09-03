@@ -75,3 +75,88 @@
     transform: scale(1.05);
   }
 }
+
+.diagonal-clip-bg {
+  background: linear-gradient(135deg, #1e3a5f 0%, #0f1419 100%);
+  clip-path: polygon(0 18%, 100% 1%, 100% 100%, 0% 100%);
+  position: relative;
+}
+
+.diagonal-clip-bg::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgb(34, 53, 82);
+  pointer-events: visible;
+  clip-path: inherit;
+  z-index: -10;
+  opacity: 0.95;
+}
+
+.diagonal-clip-bg::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  right: 10%;
+  width: 300px;
+  height: 300px;
+  background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M 10 0 L 0 0 0 10" fill="none" stroke="rgba(59,130,246,0.3)" stroke-width="1"/></pattern></defs><rect width="100" height="100" fill="url(%23grid)"/></svg>') no-repeat;
+  background-size: cover;
+  transform: translateY(-50%) rotate(15deg);
+  opacity: 0.4;
+  pointer-events: none;
+}
+
+/* Decorative elements */
+.floating-elements {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.floating-circle {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(59, 130, 246, 0.1);
+  animation: float 6s ease-in-out infinite;
+}
+
+.floating-circle:nth-child(1) {
+  width: 60px;
+  height: 60px;
+  top: 20%;
+  left: 15%;
+  animation-delay: -2s;
+}
+
+.floating-circle:nth-child(2) {
+  width: 40px;
+  height: 40px;
+  top: 60%;
+  left: 70%;
+  animation-delay: -4s;
+}
+
+.floating-circle:nth-child(3) {
+  width: 80px;
+  height: 80px;
+  top: 30%;
+  right: 20%;
+  animation-delay: -1s;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-20px) rotate(180deg);
+  }
+}

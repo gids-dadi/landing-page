@@ -1,5 +1,8 @@
 @import "tailwindcss";
+@import "tw-animate-css";
 @import "./motion-utilities.css"; 
+
+
 
 /* Global Styles */
 html,
@@ -10,6 +13,8 @@ body {
   overflow-x: hidden;
   position: relative;
 }
+
+
 
 body::before {
   content: '';
@@ -41,5 +46,15 @@ main {
   }
   100% {
     background-position: 0% 50%;
+  }
+}
+
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
   }
 }

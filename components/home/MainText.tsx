@@ -6,7 +6,7 @@ interface MainTextProps {
 
 const MainText = ({ text }: MainTextProps) => {
   return (
-    <p className="lg:w-[45%] font-poppins-regular text-lg sm:text-xl">
+    <p className="w-full font-poppins-regular text-lg sm:text-xl">
       {text}
     </p>
   );

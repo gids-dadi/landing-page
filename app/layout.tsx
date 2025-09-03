@@ -3,6 +3,8 @@ import localFont from "next/font/local";
 import "../styles/globals.css";
 import NavBar from "@/components/navBar";
 
+
+
 // Font definitions
 const poppinsBlack = localFont({
   weight: "100 200 300 400 500 600 700 800 900",
@@ -49,7 +51,7 @@ export default function RootLayout({
       <body
         className={`${poppinsBlack.variable} ${poppinsBold.variable} ${poppinsLight.variable} ${poppinsMedium.variable} ${poppinsRegular.variable} antialiased`}
       >
-        <main className="p-10 flex flex-col gap-y-10">
+        <main className="p-5 flex flex-col gap-y-10">
           <NavBar/>
         {children}
         </main>

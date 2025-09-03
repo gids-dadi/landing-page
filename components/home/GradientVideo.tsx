@@ -6,7 +6,7 @@ interface GradientVideoProps {
 
 const GradientVideo = ({ children }: GradientVideoProps) => {
   return (
-    <div className="relative w-full min-h-[600px] p-4 rounded-2xl overflow-hidden">
+    <div className="relative w-full min-h-[600px] mt-20 p-4 rounded-2xl overflow-hidden">
       <video
         src="/gradient.mov"
         autoPlay
