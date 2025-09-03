@@ -1,5 +1,5 @@
 import React from 'react';
-// import { TiArrowRight } from "react-icons/ti";
+import { TiArrowRight } from "react-icons/ti";
 
 const BillingFeatureCard = () => {
   return (
@@ -33,8 +33,7 @@ const BillingFeatureCard = () => {
           <div className="mb-12">
             <button className="bg-purple-600 text-white px-8 py-4 rounded-full font-medium text-lg hover:bg-purple-700 transition-colors duration-200 flex items-center gap-2 group">
               Start with Billing
-              {/* <TiArrowRight size={20} className="group-hover:translate-x-1 transition-transform duration-200" /> */}
-              <span className='text-xl font-bold'>&rarr;</span>
+              <TiArrowRight size={20} className="group-hover:translate-x-1 transition-transform duration-200" />
             </button>
           </div>
 
